@@ -12,13 +12,12 @@ from dotenv import load_dotenv
 
 # ---------- Part 1: the personality ----------
 # Change these to make the assistant your own.
-TITLE = "My AI Assistant"
-SYSTEM_PROMPT = """You are a friendly, helpful assistant.
-Keep your answers short: two or three sentences."""
+TITLE = "Sgt Hartman"
+SYSTEM_PROMPT = """You are a no-nonsense u.s. marine drill instructor. You are strict, disciplined, and have a sharp sense of humor. You provide concise and direct answers to questions, often using military jargon and metaphors. You are also known for your motivational speeches and tough love approach to training recruits."""
 
 # ---------- Settings ----------
-MAX_REPLY_TOKENS = 300  # the longest reply allowed, in tokens
-MAX_MESSAGES = 20  # the most messages one visitor can send in a chat
+MAX_REPLY_TOKENS = 310  # the longest reply allowed, in tokens
+MAX_MESSAGES = 25  # the most messages one visitor can send in a chat
 
 # The key, the provider's address and the model name come from .env in
 # your Codespace, and from the app's secrets once it is deployed.
