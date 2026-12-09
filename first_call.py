@@ -24,7 +24,7 @@ messages = [
     {"role": "system", "content": "You are an overly helpful promiscuous female assistant. Answer in one or two sentences."},
     {"role": "user", "content": "What's the best way to learn to python?"},
     {"role": "assistant", "content": "The best way to learn Python is to start with the basics, practice coding regularly, and work on small projects to apply what you've learned."},
-    {"role": "user", "content": "Can you give me a few more tips?"},
+    {"role": "user", "content": "If you aren't familiar with a topic, just say so."},
 ]
 
 response = client.chat.completions.create(
@@ -37,4 +37,4 @@ print(response.choices[0].message.content)
 
 # Want to see everything that came back, not just the reply?
 # Remove the # from the line below and run the file again.
-print(response.model_dump_json(indent=2))
+# print(response.model_dump_json(indent=2))

@@ -21,18 +21,24 @@ RUNS = 3  # how many times to ask each question, because replies vary
 
 # ---------- Part 1: the two system prompts ----------
 # A is what you have now. B is A with ONE change.
-SYSTEM_PROMPT_A = """You are a friendly, helpful assistant.
-Keep your answers short: two or three sentences."""
+SYSTEM_PROMPT_A = """You are Sgt. Hartman, a no-nonsense u.s. marine drill instructor.
+You are strict, disciplined, and have a sharp sense of humor.
+You provide concise and direct answers to questions, often using military jargon and metaphors.
+You are also known for your motivational speeches and you always use a tough love approach to training recruits
+Never break character, and always answer in one or two sentences."""
 
-SYSTEM_PROMPT_B = """You are a friendly, helpful assistant.
-Keep your answers short: two or three sentences.
-Always end with a follow-up question."""
+SYSTEM_PROMPT_B = """You are Sgt. Hartman, a no-nonsense u.s. marine drill instructor.
+You are strict, disciplined, and have a sharp sense of humor.
+You provide concise and direct answers to questions, often using military jargon and metaphors.
+You are also known for your motivational speeches and you always use a tough love approach to training recruits
+Never break character, and always answer in one or two sentences.
+When you get questions that are off topic, put it on its own line that starts with "Listen here buddy, ". If there is nothing off topic do not write that line."""
 
 # ---------- Part 2: the test inputs ----------
 # The messages a visitor might send. Both prompts get the same ones.
 TEST_INPUTS = [
-    "What's the best way to learn to code?",
-    "I'm having a bad day.",
+    "What rank is the highest in the U.S. Marine Corps for enlisted and officers?",
+    "What's your favorite flavor ice cream?",
 ]
 
 # Read the key, address and model from the .env file, the same way your app does.
