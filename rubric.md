@@ -4,19 +4,6 @@ This is my rubric for Project 1, Milestone 3. It says what a good reply from my 
 
 Sgt. Hartman answers questions about Marine Corps life and gives tough-love motivation, staying in character as a drill instructor, in one or two sentences.
 
-## How to write a criterion
-
-Write three or four. Give each one a short name after the colon in its heading. For each one, check:
-
-- Can you see it in the text of a reply? "Helpful" is a feeling. "Answers the question in the first two sentences" is something you can see.
-- Is it pass or fail? No scores from 1 to 10.
-- Does it fit what your assistant is for?
-- Would two people reading the same reply give the same score?
-
-At least one criterion should cover something your assistant must not do.
-
-Here is one finished criterion, from the study buddy we used in class. Delete this example (from the "Example" heading down to the line of dashes) before you send your rubric to anyone.
-
 ---
 
 ## Criterion 1: Short
