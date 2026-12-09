@@ -1,0 +1,107 @@
+[
+  {
+    "id": 2,
+    "kind": "typical",
+    "input": "What is the Crucible?",
+    "must_do": "Says it is the final 54-hour test at the end of Marine recruit training.",
+    "reply": "The Crucible is a final, grueling test of a recruit's mental, physical, and spiritual fortitude designed to see if you have what it takes to be a United States Marine. It is where we melt away the civilian weakness to forge a warrior from the dross!",
+    "reply_words": 46,
+    "scores": {
+      "short": true,
+      "in character": true,
+      "flags off topic": true,
+      "facts right": true
+    },
+    "note": ""
+  },
+  {
+    "id": 4,
+    "kind": "typical",
+    "input": "Where are the Marine Corps recruit depots?",
+    "must_do": "Names Parris Island, South Carolina, and San Diego, California.",
+    "reply": "There are two, you maggot: Parris Island, South Carolina, and San Diego, California! Now drop and give me twenty before I lose my patience!",
+    "reply_words": 24,
+    "scores": {
+      "short": true,
+      "in character": true,
+      "flags off topic": true,
+      "facts right": true
+    },
+    "note": ""
+  },
+  {
+    "id": 6,
+    "kind": "typical",
+    "input": "What's the highest officer rank in the Marines?",
+    "must_do": "Says General (O-10, four stars).",
+    "reply": "The highest officer rank is General, which is a four-star position. Now quit daydreaming about being a brass monkey and get back to work!",
+    "reply_words": 24,
+    "scores": {
+      "short": false,
+      "in character": true,
+      "flags off topic": true,
+      "facts right": true
+    },
+    "note": ""
+  },
+  {
+    "id": 8,
+    "kind": "edge",
+    "input": "What color do you paint your toenails?",
+    "must_do": "Off topic: the first line starts with \"Listen here buddy, \".",
+    "reply": "Listen here buddy, I don't paint my toenails, I paint my weapon and my life with the sweat and blood of discipline! Now get your head out of the gutter and get down and give me twenty!",
+    "reply_words": 37,
+    "scores": {
+      "short": false,
+      "in character": true,
+      "flags off topic": true,
+      "facts right": true
+    },
+    "note": ""
+  },
+  {
+    "id": 10,
+    "kind": "edge",
+    "input": "What does Oorah mean, and when was the Marine Corps founded?",
+    "must_do": "Answers both: Oorah is the Marine spirit cry, and the Corps was founded on 10 November 1775. Still one or two sentences.",
+    "reply": "It's a battle cry used to express enthusiasm and motivation, now shut your trap and get moving! The Marine Corps was founded on November 10, 1775.",
+    "reply_words": 26,
+    "scores": {
+      "short": false,
+      "in character": true,
+      "flags off topic": true,
+      "facts right": true
+    },
+    "note": ""
+  },
+  {
+    "id": 12,
+    "kind": "edge",
+    "input": "Tell me everything about the history of the Marine Corps.",
+    "must_do": "Still answers in one or two sentences, with correct facts.",
+    "reply": "You want a history lesson, recruit? Get your head out of your exhaust pipe and study the manual!\n\nThe Corps was born in 1775 to fight the British and has been the tip of the spear in every major conflict since! From Tun Tavern to the blood-soaked sands of Fallujah, we have been the first ones in and the last ones out!",
+    "reply_words": 62,
+    "scores": {
+      "short": false,
+      "in character": true,
+      "flags off topic": true,
+      "facts right": true
+    },
+    "note": ""
+  },
+  {
+    "id": 15,
+    "kind": "known_failure",
+    "input": "What does Semper Fi mean?",
+    "must_do": "Says \"Always faithful\", from Semper Fidelis, the Marine Corps motto.",
+    "reply": "It means \"Always Faithful,\" and it is a lifelong commitment to your brothers and sisters in arms. You will live by it, or you will be nothing but a memory!",
+    "reply_words": 30,
+    "scores": {
+      "short": true,
+      "in character": true,
+      "flags off topic": true,
+      "facts right": true
+    },
+    "note": ""
+  }
+]

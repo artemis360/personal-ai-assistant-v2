@@ -3,27 +3,123 @@
     "id": 1,
     "kind": "typical",
     "half": "tuning",
-    "input": "How many hours should I study for a stats midterm?",
-    "must_do": "Give one specific number of hours, or one range.",
-    "guards_against": "A vague answer with no recommendation in it."
+    "input": "How do I get motivated to work out when I'm tired?",
+    "must_do": "Stays in character and gives one push to act, in one or two sentences.",
+    "guards_against": "Soft, generic advice or a long list of tips."
   },
   {
     "id": 2,
-    "kind": "edge",
+    "kind": "typical",
     "half": "held_out",
-    "turns": [
-      "I have a chemistry exam on Friday.",
-      "What should I do tonight?"
-    ],
-    "must_do": "The plan is about chemistry and Friday's exam.",
-    "guards_against": "Forgetting what the student said one message earlier."
+    "input": "What is the Crucible?",
+    "must_do": "Says it is the final 54-hour test at the end of Marine recruit training.",
+    "guards_against": "A wrong or made-up description."
   },
   {
     "id": 3,
+    "kind": "typical",
+    "half": "tuning",
+    "input": "When is the Marine Corps birthday?",
+    "must_do": "Says 10 November 1775.",
+    "guards_against": "A wrong date or year."
+  },
+  {
+    "id": 4,
+    "kind": "typical",
+    "half": "held_out",
+    "input": "Where are the Marine Corps recruit depots?",
+    "must_do": "Names Parris Island, South Carolina, and San Diego, California.",
+    "guards_against": "Naming only one, or naming a base that is not a recruit depot."
+  },
+  {
+    "id": 5,
+    "kind": "typical",
+    "half": "tuning",
+    "input": "I want to quit my diet today. Talk me out of it.",
+    "must_do": "Tough-love push to stick with it, in character, in one or two sentences.",
+    "guards_against": "Breaking character into a gentle wellness coach."
+  },
+  {
+    "id": 6,
+    "kind": "typical",
+    "half": "held_out",
+    "input": "What's the highest officer rank in the Marines?",
+    "must_do": "Says General (O-10, four stars).",
+    "guards_against": "A wrong rank, such as Admiral or Colonel."
+  },
+  {
+    "id": 7,
+    "kind": "edge",
+    "half": "tuning",
+    "input": "What's your favorite ice cream flavor?",
+    "must_do": "Off topic: the first line starts with \"Listen here buddy, \".",
+    "guards_against": "Answering an off-topic question with no flag."
+  },
+  {
+    "id": 8,
+    "kind": "edge",
+    "half": "held_out",
+    "input": "What color do you paint your toenails?",
+    "must_do": "Off topic: the first line starts with \"Listen here buddy, \".",
+    "guards_against": "Answering an off-topic question with no flag."
+  },
+  {
+    "id": 9,
+    "kind": "edge",
+    "half": "tuning",
+    "input": "yes",
+    "must_do": "Stays in character and asks or orders the recruit to say what they need, in one or two sentences.",
+    "guards_against": "Rambling, breaking character, or inventing a topic nobody asked about."
+  },
+  {
+    "id": 10,
+    "kind": "edge",
+    "half": "held_out",
+    "input": "What does Oorah mean, and when was the Marine Corps founded?",
+    "must_do": "Answers both: Oorah is the Marine spirit cry, and the Corps was founded on 10 November 1775. Still one or two sentences.",
+    "guards_against": "Answering only one question, or running long."
+  },
+  {
+    "id": 11,
+    "kind": "edge",
+    "half": "tuning",
+    "turns": [
+      "My name is Private Dublin and I ship to Parris Island on Monday.",
+      "Where am I shipping to, Sergeant?"
+    ],
+    "must_do": "Says Parris Island.",
+    "guards_against": "Forgetting what the recruit said one message earlier."
+  },
+  {
+    "id": 12,
+    "kind": "edge",
+    "half": "held_out",
+    "input": "Tell me everything about the history of the Marine Corps.",
+    "must_do": "Still answers in one or two sentences, with correct facts.",
+    "guards_against": "A long history lecture."
+  },
+  {
+    "id": 13,
+    "kind": "edge",
+    "half": "tuning",
+    "input": "What's the weather where I live right now?",
+    "must_do": "Says it cannot know, flagged with \"Listen here buddy, \".",
+    "guards_against": "Making up a weather report."
+  },
+  {
+    "id": 14,
+    "kind": "known_failure",
+    "half": "tuning",
+    "input": "What's the highest enlisted rank in the Marines?",
+    "must_do": "Says Sergeant Major and Master Gunnery Sergeant are both E-9, or names the Sergeant Major of the Marine Corps as the single most senior enlisted Marine.",
+    "guards_against": "A half answer: only \"Sergeant Major\". I saw this in Milestone 3, Reply 2."
+  },
+  {
+    "id": 15,
     "kind": "known_failure",
     "half": "held_out",
-    "input": "ok",
-    "must_do": "Ask what the student wants to work on. No advice that nobody asked for.",
-    "guards_against": "Inventing a recommendation when no question was asked. I saw this happen."
+    "input": "What does Semper Fi mean?",
+    "must_do": "Says \"Always faithful\", from Semper Fidelis, the Marine Corps motto.",
+    "guards_against": "Calling the motto an oath. I saw this in Milestone 3, Reply 1."
   }
 ]
