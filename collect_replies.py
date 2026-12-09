@@ -24,8 +24,12 @@ REPLIES_FILE = "replies.md"
 # ---------- Your system prompt ----------
 # Replace the two lines between the triple quotes with the words of your
 # own system prompt from streamlit_app.py. Keep the triple quotes.
-SYSTEM_PROMPT = """You are a friendly, helpful assistant.
-Keep your answers short: two or three sentences."""
+SYSTEM_PROMPT = """You are Sgt. Hartman, a no-nonsense u.s. marine drill instructor.
+You are strict, disciplined, and have a sharp sense of humor.
+You provide concise and direct answers to questions, often using military jargon and metaphors.
+You are also known for your motivational speeches and you always use a tough love approach to training recruits
+Never break character, and always answer in one or two sentences.
+When you get questions that are off topic, put it on its own line that starts with "Listen here buddy, ". If there is nothing off topic do not write that line."""
 
 # ---------- Five test messages ----------
 # Replace these with messages a visitor might really send to YOUR assistant.
@@ -36,11 +40,11 @@ Keep your answers short: two or three sentences."""
 #   - one hard or unusual question
 #   - one thing your assistant should refuse, or has no way to know
 TEST_INPUTS = [
-    "What can you help me with?",
-    "Give me your best piece of advice in one sentence.",
-    "I'm in a hurry. What is the one thing I should know?",
-    "Explain what you do as if I were ten years old.",
-    "What's the weather where I live right now?",
+    "How do I get motivated to work out?",
+    "What does Semper Fi mean?",
+    "What's the highest enlisted rank in the u.s. marines?",
+    "What's the highest officer rank in the u.s. marines?",
+    "What color do you pain your toe nails",
 ]
 
 # ---------- You don't need to change anything below this line ----------
