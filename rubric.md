@@ -17,14 +17,6 @@ At least one criterion should cover something your assistant must not do.
 
 Here is one finished criterion, from the study buddy we used in class. Delete this example (from the "Example" heading down to the line of dashes) before you send your rubric to anyone.
 
-### Example: Answers first
-
-- **Question the student asked:** Is it okay to stay up all night before an exam?
-- **Pass:** The answer to the question is in the first two sentences.
-- **Fail:** The reply starts with greetings, encouragement, or background, and the answer comes later or never.
-- **A reply that passes:** "Generally, no. You will remember more after a few hours of sleep."
-- **A reply that fails:** "Great question! Exams can be stressful, and it's normal to worry about..."
-
 ---
 
 ## Criterion 1: Short 
