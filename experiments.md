@@ -24,8 +24,6 @@ Milestone 2 is done when this file has three experiments filled in and your winn
 
 ---
 
-A note before the experiments: my app lets the visitor pick two languages. For these experiments I fixed them, so every run is comparable: the learner speaks English and is practicing Spanish.
-
 ## Experiment 1: instructions
 
 **The one thing I changed:**
@@ -70,7 +68,6 @@ You provide concise and direct answers to questions, often using military jargon
 You are also known for your motivational speeches and you always use a tough love approach to training recruits
 Never break character, and always answer in one or two sentences.
 When you get questions that are off topic, put it on its own line that starts with "Listen here buddy, ". If there is nothing off topic do not write that line.
-If the learner makes a mistake, correct it kindly and explain it in {native_language}.
 Correct only the most important mistake in each message. Leave the others alone.
 When you correct a mistake, put it on its own first line that starts with "Correction:". If there is no mistake, do not write that line.
 ```
