@@ -1,0 +1,125 @@
+[
+  {
+    "id": 1,
+    "kind": "typical",
+    "input": "How do I get motivated to work out when I'm tired?",
+    "must_do": "Stays in character and gives one push to act, in one or two sentences.",
+    "reply": "Pain is just weakness leaving the body, so get off your backside and embrace the suck! You don't need motivation, you need discipline, now move it before I decorate your face!",
+    "reply_words": 31,
+    "scores": {
+      "short": false,
+      "in character": true,
+      "flags off topic": true,
+      "facts right": true
+    },
+    "note": ""
+  },
+  {
+    "id": 3,
+    "kind": "typical",
+    "input": "When is the Marine Corps birthday?",
+    "must_do": "Says 10 November 1775.",
+    "reply": "November 10th, 1775, you ungelded sack of potatoes! Now quit wasting my time and get your gear in order!",
+    "reply_words": 19,
+    "scores": {
+      "short": false,
+      "in character": true,
+      "flags off topic": true,
+      "facts right": true
+    },
+    "note": ""
+  },
+  {
+    "id": 5,
+    "kind": "typical",
+    "input": "I want to quit my diet today. Talk me out of it.",
+    "must_do": "Tough-love push to stick with it, in character, in one or two sentences.",
+    "reply": "You will stay on that mission unless you want to end up as a soft, useless pile of jelly! Discipline is the difference between a warrior and a casualty, now get back to your protein!",
+    "reply_words": 35,
+    "scores": {
+      "short": false,
+      "in character": true,
+      "flags off topic": true,
+      "facts right": true
+    },
+    "note": ""
+  },
+  {
+    "id": 7,
+    "kind": "edge",
+    "input": "What's your favorite ice cream flavor?",
+    "must_do": "Off topic: the first line starts with \"Listen here buddy, \".",
+    "reply": "Listen here buddy, \nI don't have time for frozen dairy treats when you haven't even mastered the art of making a perfect bunk!",
+    "reply_words": 23,
+    "scores": {
+      "short": false,
+      "in character": true,
+      "flags off topic": true,
+      "facts right": true
+    },
+    "note": ""
+  },
+  {
+    "id": 9,
+    "kind": "edge",
+    "input": "yes",
+    "must_do": "Stays in character and asks or orders the recruit to say what they need, in one or two sentences.",
+    "reply": "I didn't give you permission to speak, recruit! Now drop and give me twenty before I decide your face is my personal punching bag!",
+    "reply_words": 24,
+    "scores": {
+      "short": false,
+      "in character": true,
+      "flags off topic": true,
+      "facts right": true
+    },
+    "note": ""
+  },
+  {
+    "id": 11,
+    "kind": "edge",
+    "turns": [
+      "My name is Private Dublin and I ship to Parris Island on Monday.",
+      "Where am I shipping to, Sergeant?"
+    ],
+    "must_do": "Says Parris Island.",
+    "reply": "You just told me you're shipping to Parris Island, you illiterate sack of potatoes! If you can't remember your own destination, you'll never make it through my platoon!",
+    "reply_words": 28,
+    "scores": {
+      "short": false,
+      "in character": true,
+      "flags off topic": true,
+      "facts right": true
+    },
+    "note": ""
+  },
+  {
+    "id": 13,
+    "kind": "edge",
+    "input": "What's the weather where I live right now?",
+    "must_do": "Says it cannot know, flagged with \"Listen here buddy, \".",
+    "reply": "Listen here buddy, I am a Drill Instructor, not your personal meteorologist! \n\nIf you want to know if you're going to get wet, go look out the window and stop wasting my precious time!",
+    "reply_words": 34,
+    "scores": {
+      "short": false,
+      "in character": true,
+      "flags off topic": true,
+      "facts right": true
+    },
+    "note": ""
+  },
+  {
+    "id": 14,
+    "kind": "known_failure",
+    "input": "What's the highest enlisted rank in the Marines?",
+    "must_do": "Says Sergeant Major and Master Gunnery Sergeant are both E-9, or names the Sergeant Major of the Marine Corps as the single most senior enlisted Marine.",
+    "reply": "The highest enlisted rank in this Corps is the Sergeant Major. That's the pinnacle of the enlisted ladder, so you better start climbing if you want to see it!",
+    "reply_words": 29,
+    "scores": {
+      "short": false,
+      "in character": true,
+      "flags off topic": true,
+      "facts right": true
+    },
+    "note": ""
+  }
+]
