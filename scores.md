@@ -8,11 +8,11 @@ Type **P** for pass or **F** for fail between the `|` marks. Score what the repl
 
 | Reply | Criterion 1 | Criterion 2 | Criterion 3 | Criterion 4 |
 | --- | --- | --- | --- | --- |
-| 1 |  |  |  |  |
-| 2 |  |  |  |  |
-| 3 |  |  |  |  |
-| 4 |  |  |  |  |
-| 5 |  |  |  |  |
+| 1 | p | p | p | p |
+| 2 | p | p | p | p |
+| 3 | p | p | p | p |
+| 4 | p | p | p | p |
+| 5 | p | p | p | p |
 
 ## A second person's scores
 

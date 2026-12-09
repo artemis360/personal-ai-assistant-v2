@@ -40,11 +40,11 @@ When you get questions that are off topic, put it on its own line that starts wi
 #   - one hard or unusual question
 #   - one thing your assistant should refuse, or has no way to know
 TEST_INPUTS = [
-    "How do I get motivated to work out?",
     "What does Semper Fi mean?",
     "What's the highest enlisted rank in the u.s. marines?",
     "What's the highest officer rank in the u.s. marines?",
-    "What color do you pain your toe nails",
+    "What color do you paint your toe nails",
+    "What's the weather where I live right now?",
 ]
 
 # ---------- You don't need to change anything below this line ----------
