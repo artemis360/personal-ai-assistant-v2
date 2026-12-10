@@ -27,7 +27,7 @@ MAX_REPLY_TOKENS = 300  # the longest reply allowed, in tokens
 # Memory: how many past turns the model gets to see. One turn is one
 # visitor message plus the reply to it. Older turns are not sent.
 # 100 is more than a chat can reach, so at 100 nothing is left out.
-MAX_HISTORY_TURNS = 100
+MAX_HISTORY_TURNS = 3
 
 # Memory, optional: turn the older turns into a short summary and send
 # that along. The assistant remembers more, and each reply costs one
