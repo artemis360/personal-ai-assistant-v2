@@ -13,6 +13,7 @@ from dotenv import load_dotenv
 
 # ---------- Part 1: the personality ----------
 # Change these to make the assistant your own.
+TITLE = "My AI Assistant"
 # TITLE = "Sgt Hartman"
 # SYSTEM_PROMPT = """You are Sgt. Hartman, a no-nonsense u.s. marine drill instructor.
 # You are strict, disciplined, and have a sharp sense of humor.
